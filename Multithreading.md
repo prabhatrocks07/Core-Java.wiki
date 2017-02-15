@@ -17,4 +17,5 @@ No. After starting a thread, it can never be started again. If you does so, an _
 _when t1 completes its task then t2 and t3 starts executing._
 
 `public void join(long milliseconds)throws InterruptedException`
+
 _when t1 is completes its task for specified time i.e. 1500 miliseconds(3 times) then t2 and t3 starts executing._
