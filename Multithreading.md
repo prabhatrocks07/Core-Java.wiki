@@ -7,3 +7,14 @@ No. After starting a thread, it can never be started again. If you does so, an _
 * Each thread starts in a separate call stack.
 * Invoking the run() method from main thread, the run() method goes onto the current call stack rather than at the beginning of a new call stack.
 *  There is no context-switching because here t1 and t2 will be treated as normal object not thread object. It becomes sequential call rather than a simultaneous call. It gets executed even before main thread execution. 
+
+### The join() method
+
+* The join() method waits for a thread to die. In other words, it causes the currently running threads to stop executing until the thread it joins with completes its task.
+
+`public void join()throws InterruptedException`
+
+_when t1 completes its task then t2 and t3 starts executing._
+
+`public void join(long milliseconds)throws InterruptedException`
+_when t1 is completes its task for specified time i.e. 1500 miliseconds(3 times) then t2 and t3 starts executing._
