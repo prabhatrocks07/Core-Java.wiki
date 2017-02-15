@@ -26,4 +26,5 @@ _when t1 is completes its task for specified time i.e. 1500 miliseconds(3 times)
 * Its life depends on user threads.
 * It is a low priority thread.
 
-> **Note:** If you want to make a user thread as Daemon, it must not be started otherwise it will throw IllegalThreadStateException.
+> **Note:** If a user thread is set as Daemon after it is already started, it will throw IllegalThreadStateException.
+> If you want to make a user thread as Daemon, it must be done before start().
