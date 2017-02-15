@@ -19,3 +19,11 @@ _when t1 completes its task then t2 and t3 starts executing._
 `public void join(long milliseconds)throws InterruptedException`
 
 _when t1 is completes its task for specified time i.e. 1500 miliseconds(3 times) then t2 and t3 starts executing._
+
+### Daemon Thread in Java
+
+* It provides services to user threads for background supporting tasks. It has no role in life than to serve user threads.
+* Its life depends on user threads.
+* It is a low priority thread.
+
+> **Note:** If you want to make a user thread as Daemon, it must not be started otherwise it will throw IllegalThreadStateException.
