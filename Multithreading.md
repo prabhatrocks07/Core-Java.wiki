@@ -75,7 +75,7 @@ The JVM shuts down when:
 
 ### The addShutdownHook(Thread hook) method
 
-The addShutdownHook() method of Runtime class is used to register the thread with the Virtual Machine. Syntax:
+* The addShutdownHook() method of Runtime class is used to register the thread with the Virtual Machine. Syntax:
 
 `public void addShutdownHook(Thread hook){}  `
 
