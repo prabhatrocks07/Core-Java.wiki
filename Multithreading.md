@@ -138,3 +138,4 @@ There are many ways:
 
 * **Note:** Garbage collection is performed by a daemon thread called Garbage Collector(GC). This thread calls the finalize() method before object is garbage collected.
 
+* **Note:** Neither finalization nor garbage collection is guaranteed.
