@@ -83,3 +83,5 @@ The JVM shuts down when:
 * The object of Runtime class can be obtained by calling the static factory method getRuntime(). For example:
 
 `Runtime r = Runtime.getRuntime();`
+
+* **Note:** The shutdown sequence can be stopped by invoking the halt(int) method of Runtime class.
