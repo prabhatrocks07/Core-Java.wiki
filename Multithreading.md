@@ -8,6 +8,8 @@ No. After starting a thread, it can never be started again. If you does so, an _
 * Invoking the run() method from main thread, the run() method goes onto the current call stack rather than at the beginning of a new call stack.
 *  There is no context-switching because here t1 and t2 will be treated as normal object not thread object. It becomes sequential call rather than a simultaneous call. It gets executed even before main thread execution. 
 
+* If we call run() method twice, thread gets executed twice without any exception.
+
 ### The join() method
 
 * The join() method waits for a thread to die. In other words, it causes the currently running threads to stop executing until the thread it joins with completes its task.
