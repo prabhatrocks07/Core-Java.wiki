@@ -65,14 +65,16 @@ It is used in Servlet and JSP where container creates a thread pool to process t
 
 The JVM shuts down when:
 
-    * user presses ctrl+c on the command prompt
+  * user presses ctrl+c on the command prompt
 
-    * System.exit(int) method is invoked
+  * System.exit(int) method is invoked
 
-    * user logoff
+  * user logoff
 
-    * user shutdown etc.
+  * user shutdown etc.
 
 ### The addShutdownHook(Thread hook) method
 
 The addShutdownHook() method of Runtime class is used to register the thread with the Virtual Machine. Syntax:
+
+`public void addShutdownHook(Thread hook){}  `
