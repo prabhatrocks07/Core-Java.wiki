@@ -50,3 +50,5 @@ It is used in Servlet and JSP where container creates a thread pool to process t
 ### ThreadGroup
 
 * Java provides a convenient way to group multiple threads in a single object. In such way, we can suspend, resume or interrupt group of threads by a single method call.
+
+* **Note:** Now suspend(), resume() and stop() methods are deprecated.
