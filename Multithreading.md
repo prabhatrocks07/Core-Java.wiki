@@ -85,3 +85,29 @@ The JVM shuts down when:
 `Runtime r = Runtime.getRuntime();`
 
 * **Note:** The shutdown sequence can be stopped by invoking the halt(int) method of Runtime class.
+
+
+### Java Garbage Collection
+
+Garbage Collection is process of reclaiming the runtime unused memory automatically. In other words, it is a way to destroy the unused objects.
+
+#### Advantage of Garbage Collection
+
+* It makes java memory efficient because garbage collector removes the unreferenced objects from heap memory.
+
+* It is automatically done by the garbage collector(a part of JVM) so we don't need to make extra efforts.
+
+#### How can an object be unreferenced?
+
+There are many ways:
+
+  * By nulling the reference
+
+  * By assigning a reference to another
+
+  * By annonymous object etc.
+
+#### 1) By nulling a reference:
+
+`Employee e=new Employee();  
+ e=null;  `
