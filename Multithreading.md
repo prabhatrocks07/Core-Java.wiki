@@ -47,8 +47,10 @@ _when t1 is completes its task for specified time i.e. 1500 miliseconds(3 times)
 
 It is used in Servlet and JSP where container creates a thread pool to process the request.
 
-### ThreadGroup
+### ThreadGroup in Java
 
 * Java provides a convenient way to group multiple threads in a single object. In such way, we can suspend, resume or interrupt group of threads by a single method call.
 
 * **Note:** Now suspend(), resume() and stop() methods are deprecated.
+
+* Java thread group is implemented by java.lang.ThreadGroup class.
