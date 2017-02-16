@@ -54,3 +54,9 @@ It is used in Servlet and JSP where container creates a thread pool to process t
 * **Note:** Now suspend(), resume() and stop() methods are deprecated.
 
 * Java thread group is implemented by java.lang.ThreadGroup class.
+
+### Java Shutdown Hook
+
+* The shutdown hook can be used to perform cleanup resource or save the state when JVM shuts down normally or abruptly.
+
+* Performing clean resource means closing log file, sending some alerts or something else. So if you want to execute some code before JVM shuts down, use shutdown hook.
