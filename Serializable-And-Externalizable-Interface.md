@@ -17,7 +17,7 @@ To serialize an object means to convert its state to a byte stream so that the b
 
 * Serializable is a marker interface (has no data member and method).
 
-* The Cloneable, Runnable and Remote are also marker interfaces.
+* The **_Cloneable_** and **_Remote_** are also marker interfaces.
 
 ### Java Serialization with Inheritance (IS-A Relationship)
 
