@@ -155,7 +155,7 @@ There are many ways:
 
 * **Open Notepad using exec()** 
 
->    Runtime.getRuntime().exec("notepad");//will open a new notepad
+      Runtime.getRuntime().exec("notepad");//will open a new notepad
 
 * **How to shutdown system in Java**
 
@@ -163,16 +163,18 @@ There are many ways:
 
     * Here you can use -s switch to shutdown system, -r switch to restart system and -t switch to specify time delay.
 
->     Runtime.getRuntime().exec("shutdown -s -t 0");
+      Runtime.getRuntime().exec("shutdown -s -t 0");
 
 * **How to shutdown windows system in Java** 
 
->     Runtime.getRuntime().exec("c:\\Windows\\System32\\shutdown -s -t 0");  
+      Runtime.getRuntime().exec("c:\\Windows\\System32\\shutdown -s -t 0");  
 
 * **How to restart system in Java**
 
->    Runtime.getRuntime().exec("shutdown -r -t 0");  
+     Runtime.getRuntime().exec("shutdown -r -t 0");  
 
 #### Runtime availableProcessors() 
 
->    Runtime.getRuntime().availableProcessors();
+* Returns the number of processors available to the Java virtual machine. 
+
+     Runtime.getRuntime().availableProcessors();
