@@ -181,3 +181,8 @@ There are many ways:
 
 #### Runtime freeMemory() and totalMemory() method
 
+* **totalMemory()** -  Returns the total amount of memory in the Java virtual machine.
+
+* **freeMemory()** - Returns the amount of free memory in the Java Virtual Machine
+
+
