@@ -149,3 +149,8 @@ There are many ways:
 * There is only one instance of java.lang.Runtime class is available for one java application.
 
 * The **Runtime.getRuntime()** method returns the singleton instance of Runtime class.
+
+
+### Runtime exec() method
+
+* **Open Notepad using exec()** `Runtime.getRuntime().exec("notepad");//will open a new notepad  `
