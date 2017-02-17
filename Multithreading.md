@@ -151,6 +151,26 @@ There are many ways:
 * The **Runtime.getRuntime()** method returns the singleton instance of Runtime class.
 
 
-### Runtime exec() method
+#### Runtime exec() method
 
-* **Open Notepad using exec()** `Runtime.getRuntime().exec("notepad");//will open a new notepad  `
+* **Open Notepad using exec()** 
+
+    Runtime.getRuntime().exec("notepad");//will open a new notepad
+
+* **How to shutdown system in Java**
+
+    * You can use shutdown -s command to shutdown system. For windows OS, you need to provide full path of shutdown command e.g. c:\\Windows\\System32\\shutdown.
+
+    * Here you can use -s switch to shutdown system, -r switch to restart system and -t switch to specify time delay.
+
+    Runtime.getRuntime().exec("shutdown -s -t 0");
+
+* **How to shutdown windows system in Java** 
+
+     Runtime.getRuntime().exec("c:\\Windows\\System32\\shutdown -s -t 0");  
+
+* **How to restart system in Java**
+
+    Runtime.getRuntime().exec("shutdown -r -t 0");  
+
+#### Runtime availableProcessors() 
